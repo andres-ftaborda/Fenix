@@ -1,0 +1,8 @@
+{
+  "name": "FÉNIX CRM MVP",
+  "description": "An internal CRM for managing leads, WhatsApp conversations via YCloud, and sales productivity with role-based access and automated status tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
